@@ -1,5 +1,0 @@
-This is the first of several projects submitted for review and consideration in the pursuit of Udacity’s Full Stack Nanodegree. This project meets requirements outlined in an Udacity-supplied project guide last accessed on 12/20/15 [[google docs](https://docs.google.com/document/d/1joDQNQl_4icYYm6tM_F9ch5hZEH_f157hlljSUGOLWs/pub?embedded=true)]. The primary parameters for completion are outlined in the guide, and include elements related to Functionality, Code Quality, Comments, and Documentation.
-
-This project was evaluated for contribution to Udacity Nanodegree project portfolio and was found to "Exceed Specifications".
-
-The specific aim of the project is to build Python code which specifies a list of movie titles and related attributes (poster art, movie trailer, and tagline) to be displayed on a webpage for user review. I have extended this project by adding opportunities for user input, input validation and error handling, and front-end modifications to clarify the intent of the project to the end user, which I will call out below.
