@@ -29,16 +29,19 @@ For the beta/extended functionality area, I became interested in the problem of 
 Because of the option to input something novel/undefined, we now have to handle anything that a human comes up with. Some potential problem areas:	
 
 ### 	(1) Keyboard-Mashing (Typos and Invalid Words)
-	In final_cut.py, we call check_word using the raw input as the argument to protect against typos and cat-on-the-keyboard entries. check_word leverages urllib and the geturl function to connect to http://dictionary.reference.com/browse/ and determine whether redirected url matches requested query. Note on the concept here: dictionary.reference.com valid word urls match a specific convention. If a word is invalid we are redirected to a suggested entry page, which would not match our expectations and flags for invalid entry. If check fails, users are given an opportunity to try another entry. This problem area is addressed by my project.
+In final_cut.py, we call check_word using the raw input as the argument to protect against typos and cat-on-the-keyboard entries. check_word leverages urllib and the geturl function to connect to http://dictionary.reference.com/browse/ and determine whether redirected url matches requested query. Note on the concept here: dictionary.reference.com valid word urls match a specific convention. If a word is invalid we are redirected to a suggested entry page, which would not match our expectations and flags for invalid entry. If check fails, users are given an opportunity to try another entry. This problem area is addressed by my project.
 
 ### 	(2) Profanity
-	After we get the raw input, we call check_profanity using the input as an argument. check_profanity leverages urllib to connect to wdyl.com/profanity?q= and determine whether user input string matches a google-maintained database of not-so-nice words. Note: per Udacity lesson, wdyl.com returns a string value of true or false matching against a list that google maintains. It is likely that users could get creative and foil this check. If check fails, users are given an opportunity to try another entry. This problem area is addressed by my project.
+After we get the raw input, we call check_profanity using the input as an argument. check_profanity leverages urllib to connect to wdyl.com/profanity?q= and determine whether user input string matches a google-maintained database of not-so-nice words. Note: per Udacity lesson, wdyl.com returns a string value of true or false matching against a list that google maintains. It is likely that users could get creative and foil this check. If check fails, users are given an opportunity to try another entry. This problem area is addressed by my project.
 
 ### 	(3) Legitimate Movie Queries
-	Once we've passed our validation points, for the sake of the thought experiment we take a perhaps generous assumption that we are dealing with a legitimate movie query.	We have some specific goals in mind with regard to how we want to present this output. In this under-development area, we may not have met all of these goals yet:	
-	(a) Trailer, Title, Poster, and Tagline populate a new, custom class of media.py defined by raw user input;
-	(b) Trailer, Title, Poster, and Tagline are presented in format from modified fresh_tomatoes.py file provided in Udacity course (green_tomatoes.py);
-	(c) All elements in the custom class are relevant to each other, that is, pertain to the same movie.
+Once we've passed our validation points, for the sake of the thought experiment we take a perhaps generous assumption that we are dealing with a legitimate movie query.	We have some specific goals in mind with regard to how we want to present this output. In this under-development area, we may not have met all of these goals yet:	
+ (a) Trailer, Title, Poster, and Tagline populate a new, custom class of media.py defined by raw user input;
+ 
+ (b) Trailer, Title, Poster, and Tagline are presented in format from modified fresh_tomatoes.py file provided in Udacity course (green_tomatoes.py);
+ 
+ (c) All elements in the custom class are relevant to each other, that is, pertain to the same movie.
 And finally:
-	(d) No errors on the presentation layer.
+ 
+ (d) No errors on the presentation layer.
 To accommodate the under-development functionality, a modified fresh_tomatoes.py file was created to generate a different user experience in the beta area.
